@@ -1,0 +1,11 @@
+# build products and renders: regenerate with ./render.sh
+build/
+out/
+stills/
+
+# media and large intermediates
+*.mp4
+*.mkv
+*.wav
+*.ppm
+__pycache__/
